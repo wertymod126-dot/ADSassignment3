@@ -1,4 +1,4 @@
-**Assignment ADS 3**
+>**Assignment ADS 3**                 
 **Student:** Shangerey Adilbek  
 **Group:** SE-2513
 
@@ -19,3 +19,7 @@ Time complexity of a merge sort is O(nlogn) because it uses divide and conquer a
 Linear search works by going through array elements until match with the target argument is found. 
 Time complexity of linear search is O(n) on average case.
 
+C.
+<img width="476" height="224" alt="изображение" src="https://github.com/user-attachments/assets/4b486c63-a318-4064-8402-a86b18d241b6" />
+<img width="511" height="229" alt="изображение" src="https://github.com/user-attachments/assets/4768f7cc-2019-4a84-963c-704f8c7f6fca" />
+<img width="529" height="227" alt="изображение" src="https://github.com/user-attachments/assets/38a1726e-939e-4e61-8548-a232dde69a10" />
