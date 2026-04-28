@@ -23,3 +23,10 @@ C.
 <img width="476" height="224" alt="изображение" src="https://github.com/user-attachments/assets/4b486c63-a318-4064-8402-a86b18d241b6" />
 <img width="511" height="229" alt="изображение" src="https://github.com/user-attachments/assets/4768f7cc-2019-4a84-963c-704f8c7f6fca" />
 <img width="529" height="227" alt="изображение" src="https://github.com/user-attachments/assets/38a1726e-939e-4e61-8548-a232dde69a10" />
+
+
+E.
+
+I have learned that algorithms  effeciency is directly connected to how a system scales. While basic algorithms like bubble sort are easy to understand and implement,the quadratic growth makes it highly unefficient for large sets of data. On the other hand , merge sort uses "divive and conquer" approach, where breaking big problem into smaller tasks makes it efficient even when the input size grows.
+Theres definetily a differance between theoretical big o notation and practical performance. For example linear search's time  complexity is O(n) but it can be faster or slower than that depending on where the target element is located in the array.
+By far the most challenges i faced during implementation is Merge sort and usage of nano time because merge sort was a tricky concept for me and i couldnt seem to crack the code of it for a while. 
